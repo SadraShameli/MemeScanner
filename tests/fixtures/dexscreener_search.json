@@ -1,0 +1,223 @@
+{
+ "schemaVersion": "1.0.0",
+ "pairs": [
+  {
+   "chainId": "solana",
+   "dexId": "meteora",
+   "url": "https://dexscreener.com/solana/5afbwvsqpjf4cgejq4tajzyypyuvyktrrn3sahnrpnmv",
+   "pairAddress": "5AFbwVSQPJf4cgEjq4TajZYyPYUvYktrRN3SahNrPnmv",
+   "labels": [
+    "DLMM"
+   ],
+   "baseToken": {
+    "address": "4kjruqGHDsSqkMdFfCjV7Vb62HPFhtXyWc2t6JpQzDnz",
+    "name": "GTA VI",
+    "symbol": "GTA6"
+   },
+   "quoteToken": {
+    "address": "So11111111111111111111111111111111111111112",
+    "name": "Wrapped SOL",
+    "symbol": "SOL"
+   },
+   "priceNative": "0.00009739",
+   "priceUsd": "0.008108",
+   "txns": {
+    "m5": {
+     "buys": 23,
+     "sells": 12
+    },
+    "h1": {
+     "buys": 248,
+     "sells": 198
+    },
+    "h6": {
+     "buys": 2139,
+     "sells": 1606
+    },
+    "h24": {
+     "buys": 14632,
+     "sells": 10032
+    }
+   },
+   "volume": {
+    "h24": 1502535.54,
+    "h6": 214148.39,
+    "h1": 22026.79,
+    "m5": 3013.85
+   },
+   "priceChange": {
+    "m5": -0.33,
+    "h1": 1.48,
+    "h6": 3.87,
+    "h24": -30.79
+   },
+   "liquidity": {
+    "usd": 90035.24,
+    "base": 2383024,
+    "quote": 849.2878
+   },
+   "fdv": 8108827,
+   "marketCap": 8108827,
+   "pairCreatedAt": 1793282181000,
+   "info": {
+    "imageUrl": "https://cdn.dexscreener.com/cms/images/lwZpiYOTcTq51oKH?width=800&height=800&quality=95&format=auto",
+    "openGraph": "https://cdn.dexscreener.com/token-images/og/solana/4kjruqGHDsSqkMdFfCjV7Vb62HPFhtXyWc2t6JpQzDnz?timestamp=1794391800000",
+    "websites": [
+     {
+      "url": "https://www.stonkfun.xyz/token/4kjruqGHDsSqkMdFfCjV7Vb62HPFhtXyWc2t6JpQzDnz",
+      "label": "Website"
+     }
+    ],
+    "socials": [
+     {
+      "url": "https://x.com/RockstarGames",
+      "type": "twitter"
+     }
+    ]
+   }
+  },
+  {
+   "chainId": "solana",
+   "dexId": "meteora",
+   "url": "https://dexscreener.com/solana/xg71xrhn7mej5akrzgteuyeitlbbzyncpbn69bryd5a",
+   "pairAddress": "xg71xrhn7MEj5akrZGteuYeiTLbBzyNCpBn69bRYd5a",
+   "labels": [
+    "DLMM"
+   ],
+   "baseToken": {
+    "address": "4kjruqGHDsSqkMdFfCjV7Vb62HPFhtXyWc2t6JpQzDnz",
+    "name": "GTA VI",
+    "symbol": "GTA6"
+   },
+   "quoteToken": {
+    "address": "So11111111111111111111111111111111111111112",
+    "name": "Wrapped SOL",
+    "symbol": "SOL"
+   },
+   "priceNative": "0.00009768",
+   "priceUsd": "0.008143",
+   "txns": {
+    "m5": {
+     "buys": 1,
+     "sells": 1
+    },
+    "h1": {
+     "buys": 47,
+     "sells": 5
+    },
+    "h6": {
+     "buys": 264,
+     "sells": 119
+    },
+    "h24": {
+     "buys": 2124,
+     "sells": 847
+    }
+   },
+   "volume": {
+    "h24": 538639.07,
+    "h6": 73838.34,
+    "h1": 4619.49,
+    "m5": 2.92
+   },
+   "priceChange": {
+    "m5": -0.1,
+    "h1": 2.54,
+    "h6": 4.16,
+    "h24": -29.57
+   },
+   "liquidity": {
+    "usd": 218758.29,
+    "base": 3793262,
+    "quote": 2253.4166
+   },
+   "fdv": 8143636,
+   "marketCap": 8143636,
+   "pairCreatedAt": 1787858343000,
+   "info": {
+    "imageUrl": "https://cdn.dexscreener.com/cms/images/lwZpiYOTcTq51oKH?width=800&height=800&quality=95&format=auto",
+    "openGraph": "https://cdn.dexscreener.com/token-images/og/solana/4kjruqGHDsSqkMdFfCjV7Vb62HPFhtXyWc2t6JpQzDnz?timestamp=1794391800000",
+    "websites": [
+     {
+      "url": "https://www.stonkfun.xyz/token/4kjruqGHDsSqkMdFfCjV7Vb62HPFhtXyWc2t6JpQzDnz",
+      "label": "Website"
+     }
+    ],
+    "socials": [
+     {
+      "url": "https://x.com/RockstarGames",
+      "type": "twitter"
+     }
+    ]
+   }
+  },
+  {
+   "chainId": "robinhood",
+   "dexId": "uniswap",
+   "url": "https://dexscreener.com/robinhood/0x78e6ae5bf2c7403e3dbd056b1c981a05fe4c39fab3ee3486e89090e000821ed3",
+   "pairAddress": "0x78e6ae5bf2c7403e3dbd056b1c981a05fe4c39fab3ee3486e89090e000821ed3",
+   "labels": [
+    "v4"
+   ],
+   "baseToken": {
+    "address": "0x2201E0d90F9F443bB337f528558e019fbeDA1D94",
+    "name": "GTA6",
+    "symbol": "GTA VI"
+   },
+   "quoteToken": {
+    "address": "0x0000000000000000000000000000000000000000",
+    "name": "Ether",
+    "symbol": "ETH"
+   },
+   "priceNative": "0.000000003776",
+   "priceUsd": "0.000007719",
+   "txns": {
+    "m5": {
+     "buys": 0,
+     "sells": 0
+    },
+    "h1": {
+     "buys": 0,
+     "sells": 0
+    },
+    "h6": {
+     "buys": 0,
+     "sells": 0
+    },
+    "h24": {
+     "buys": 2,
+     "sells": 2
+    }
+   },
+   "volume": {
+    "h24": 169.66,
+    "h6": 0,
+    "h1": 0,
+    "m5": 0
+   },
+   "priceChange": {
+    "h24": -0.72
+   },
+   "liquidity": {
+    "usd": 7354.9,
+    "base": 476384366,
+    "quote": 1.7992
+   },
+   "fdv": 7720,
+   "marketCap": 7720,
+   "pairCreatedAt": 1786629659000,
+   "info": {
+    "imageUrl": "https://cdn.dexscreener.com/cms/images/FzNUVa0MXMkW-Gx1?width=800&height=800&quality=95&format=auto",
+    "header": "https://cdn.dexscreener.com/cms/images/FslegQgvTT7aUzY1?width=1500&height=500&quality=95&format=auto",
+    "openGraph": "https://cdn.dexscreener.com/token-images/og/robinhood/0x2201e0d90f9f443bb337f528558e019fbeda1d94?timestamp=1794391800000",
+    "websites": [],
+    "socials": [
+     {
+      "url": "https://x.com/GTA6_rh",
+      "type": "twitter"
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,653 @@
+{
+  "key": "events",
+  "title": "Meme coin events",
+  "queries": [
+    "TRUMP",
+    "MAGA",
+    "MELANIA",
+    "Kekius",
+    "Department of Government Efficiency",
+    "Peanut the Squirrel",
+    "jeo boden",
+    "Kamala"
+  ],
+  "include": [
+    "trump",
+    "maga",
+    "melania",
+    "kekius*",
+    "government efficiency",
+    "peanut",
+    "boden",
+    "kamala",
+    "tremp",
+    "gamestop"
+  ],
+  "catalysts": [
+    {
+      "key": "bitcoin_halving_2024",
+      "title": "Bitcoin halving (scheduled)",
+      "instant": "2024-04-20T00:09:00Z",
+      "kind": "scheduled_hype",
+      "subjects": [
+        {
+          "chain": "solana",
+          "address": "EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm",
+          "symbol": "$WIF",
+          "name": "dogwifhat",
+          "pools": [
+            "D6NdKrKNQPmRZCCnG1GqXtF7MMoHB7qR6GU5TkG59Qz1"
+          ]
+        },
+        {
+          "chain": "solana",
+          "address": "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
+          "symbol": "Bonk",
+          "name": "Bonk",
+          "pools": [
+            "5zpyutJu9ee6jFymDGoK7F6S5Kczqtc9FomP3ueKuyA9"
+          ]
+        },
+        {
+          "chain": "solana",
+          "address": "7GCihgDB8fe6KNjn2MYtkzZcRjQy3t9GHdC8uHYmW2hr",
+          "symbol": "POPCAT",
+          "name": "Popcat",
+          "pools": [
+            "FRhB8L7Y9Qq41qZXYLtC2nw8An1RJfLLxRF2x9RwLLMo"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "roaring_kitty_returns",
+      "title": "Roaring Kitty returns (surprise)",
+      "instant": "2024-05-13T12:00:00Z",
+      "kind": "surprise_hype",
+      "subjects": [
+        {
+          "chain": "solana",
+          "address": "8wXtPeU6557ETkp9WHFY1n1EcU6NxDvbAggHGsMYiHsB",
+          "symbol": "GME",
+          "name": "GameStop",
+          "pools": [
+            "9tz6vYKiBDLYx2RnGWC5tESu4pyVE4jD6Tm56352UGte"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "roaring_kitty_livestream",
+      "title": "Roaring Kitty livestream (scheduled)",
+      "instant": "2024-06-07T16:00:00Z",
+      "kind": "scheduled_hype",
+      "subjects": [
+        {
+          "chain": "solana",
+          "address": "8wXtPeU6557ETkp9WHFY1n1EcU6NxDvbAggHGsMYiHsB",
+          "symbol": "GME",
+          "name": "GameStop",
+          "pools": [
+            "9tz6vYKiBDLYx2RnGWC5tESu4pyVE4jD6Tm56352UGte"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "biden_trump_debate",
+      "title": "Biden-Trump debate (scheduled)",
+      "instant": "2024-06-28T01:00:00Z",
+      "kind": "scheduled_hype",
+      "subjects": [
+        {
+          "chain": "solana",
+          "address": "3psH1Mj1f7yUfaD5gh6Zj7epE8hhrMkMETgv5TshQA4o",
+          "symbol": "boden",
+          "name": "jeo boden",
+          "pools": [
+            "6UYbX1x8YUcFj8YstPYiZByG7uQzAq2s46ZWphUMkjg5"
+          ]
+        },
+        {
+          "chain": "ethereum",
+          "address": "0x576e2BeD8F7b46D34016198911Cdf9886f78bea7",
+          "symbol": "TRUMP",
+          "name": "MAGA",
+          "pools": [
+            "0xE4b8583cCB95b25737C016ac88E539D0605949e8"
+          ]
+        },
+        {
+          "chain": "solana",
+          "address": "FU1q8vJpZNUrmqsciSjp8bAKKidGsLmouB8CBdf8TKQv",
+          "symbol": "tremp",
+          "name": "doland tremp",
+          "pools": [
+            "5o9kGvozArYNWfbYTZD1WDRkPkkDr6LdpQbUUqM57nFJ"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "trump_shot_rally",
+      "title": "Trump shot at rally (surprise)",
+      "instant": "2024-07-14T00:00:00Z",
+      "kind": "surprise_hype",
+      "subjects": [
+        {
+          "chain": "ethereum",
+          "address": "0x576e2BeD8F7b46D34016198911Cdf9886f78bea7",
+          "symbol": "TRUMP",
+          "name": "MAGA",
+          "pools": [
+            "0xE4b8583cCB95b25737C016ac88E539D0605949e8"
+          ]
+        },
+        {
+          "chain": "solana",
+          "address": "FU1q8vJpZNUrmqsciSjp8bAKKidGsLmouB8CBdf8TKQv",
+          "symbol": "tremp",
+          "name": "doland tremp",
+          "pools": [
+            "5o9kGvozArYNWfbYTZD1WDRkPkkDr6LdpQbUUqM57nFJ"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "trump_shot_rally_boden",
+      "title": "Trump shot at rally, BODEN side (bad news)",
+      "instant": "2024-07-14T00:00:00Z",
+      "kind": "negative_surprise",
+      "subjects": [
+        {
+          "chain": "solana",
+          "address": "3psH1Mj1f7yUfaD5gh6Zj7epE8hhrMkMETgv5TshQA4o",
+          "symbol": "boden",
+          "name": "jeo boden",
+          "pools": [
+            "6UYbX1x8YUcFj8YstPYiZByG7uQzAq2s46ZWphUMkjg5"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "biden_drops_out",
+      "title": "Biden drops out (surprise)",
+      "instant": "2024-07-21T17:46:00Z",
+      "kind": "surprise_hype",
+      "subjects": [
+        {
+          "chain": "solana",
+          "address": "HnKkzR1YtFbUUxM6g3iVRS2RY68KHhGV7bNdfF1GCsJB",
+          "symbol": "KAMA",
+          "name": "Kamala Horris",
+          "pools": [
+            "JC9HSjtyJLTxqQRYHZt642LBnCfPBofZBaBRHgwV4nR"
+          ]
+        },
+        {
+          "chain": "ethereum",
+          "address": "0x576e2BeD8F7b46D34016198911Cdf9886f78bea7",
+          "symbol": "TRUMP",
+          "name": "MAGA",
+          "pools": [
+            "0xE4b8583cCB95b25737C016ac88E539D0605949e8"
+          ]
+        },
+        {
+          "chain": "solana",
+          "address": "FU1q8vJpZNUrmqsciSjp8bAKKidGsLmouB8CBdf8TKQv",
+          "symbol": "tremp",
+          "name": "doland tremp",
+          "pools": [
+            "5o9kGvozArYNWfbYTZD1WDRkPkkDr6LdpQbUUqM57nFJ"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "biden_drops_out_boden",
+      "title": "Biden drops out, BODEN side (bad news)",
+      "instant": "2024-07-21T17:46:00Z",
+      "kind": "negative_surprise",
+      "subjects": [
+        {
+          "chain": "solana",
+          "address": "3psH1Mj1f7yUfaD5gh6Zj7epE8hhrMkMETgv5TshQA4o",
+          "symbol": "boden",
+          "name": "jeo boden",
+          "pools": [
+            "6UYbX1x8YUcFj8YstPYiZByG7uQzAq2s46ZWphUMkjg5"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "trump_bitcoin_conference",
+      "title": "Trump at Bitcoin conference (scheduled)",
+      "instant": "2024-07-27T21:00:00Z",
+      "kind": "scheduled_hype",
+      "subjects": [
+        {
+          "chain": "ethereum",
+          "address": "0x576e2BeD8F7b46D34016198911Cdf9886f78bea7",
+          "symbol": "TRUMP",
+          "name": "MAGA",
+          "pools": [
+            "0xE4b8583cCB95b25737C016ac88E539D0605949e8"
+          ]
+        },
+        {
+          "chain": "solana",
+          "address": "FU1q8vJpZNUrmqsciSjp8bAKKidGsLmouB8CBdf8TKQv",
+          "symbol": "tremp",
+          "name": "doland tremp",
+          "pools": [
+            "5o9kGvozArYNWfbYTZD1WDRkPkkDr6LdpQbUUqM57nFJ"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "harris_trump_debate",
+      "title": "Harris-Trump debate (scheduled)",
+      "instant": "2024-09-11T01:00:00Z",
+      "kind": "scheduled_hype",
+      "subjects": [
+        {
+          "chain": "ethereum",
+          "address": "0x576e2BeD8F7b46D34016198911Cdf9886f78bea7",
+          "symbol": "TRUMP",
+          "name": "MAGA",
+          "pools": [
+            "0xE4b8583cCB95b25737C016ac88E539D0605949e8"
+          ]
+        },
+        {
+          "chain": "solana",
+          "address": "FU1q8vJpZNUrmqsciSjp8bAKKidGsLmouB8CBdf8TKQv",
+          "symbol": "tremp",
+          "name": "doland tremp",
+          "pools": [
+            "5o9kGvozArYNWfbYTZD1WDRkPkkDr6LdpQbUUqM57nFJ"
+          ]
+        },
+        {
+          "chain": "solana",
+          "address": "HnKkzR1YtFbUUxM6g3iVRS2RY68KHhGV7bNdfF1GCsJB",
+          "symbol": "KAMA",
+          "name": "Kamala Horris",
+          "pools": [
+            "JC9HSjtyJLTxqQRYHZt642LBnCfPBofZBaBRHgwV4nR"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "us_election_2024",
+      "title": "US election result (scheduled)",
+      "instant": "2024-11-06T06:00:00Z",
+      "kind": "scheduled_hype",
+      "subjects": [
+        {
+          "chain": "ethereum",
+          "address": "0x576e2BeD8F7b46D34016198911Cdf9886f78bea7",
+          "symbol": "TRUMP",
+          "name": "MAGA",
+          "pools": [
+            "0xE4b8583cCB95b25737C016ac88E539D0605949e8"
+          ]
+        },
+        {
+          "chain": "solana",
+          "address": "FU1q8vJpZNUrmqsciSjp8bAKKidGsLmouB8CBdf8TKQv",
+          "symbol": "tremp",
+          "name": "doland tremp",
+          "pools": [
+            "5o9kGvozArYNWfbYTZD1WDRkPkkDr6LdpQbUUqM57nFJ"
+          ]
+        },
+        {
+          "chain": "solana",
+          "address": "HnKkzR1YtFbUUxM6g3iVRS2RY68KHhGV7bNdfF1GCsJB",
+          "symbol": "KAMA",
+          "name": "Kamala Horris",
+          "pools": [
+            "JC9HSjtyJLTxqQRYHZt642LBnCfPBofZBaBRHgwV4nR"
+          ]
+        },
+        {
+          "chain": "solana",
+          "address": "3psH1Mj1f7yUfaD5gh6Zj7epE8hhrMkMETgv5TshQA4o",
+          "symbol": "boden",
+          "name": "jeo boden",
+          "pools": [
+            "6UYbX1x8YUcFj8YstPYiZByG7uQzAq2s46ZWphUMkjg5"
+          ]
+        },
+        {
+          "chain": "bsc",
+          "address": "0xbA2aE424d960c26247Dd6c32edC70B295c744C43",
+          "symbol": "DOGE",
+          "name": "Dogecoin",
+          "pools": [
+            "0x353d328eFbEf48b79a570cBc2fdE20F40e9f2063"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "pnut_binance_listing",
+      "title": "PNUT Binance listing (surprise)",
+      "instant": "2024-11-11T12:00:00Z",
+      "kind": "surprise_hype",
+      "subjects": [
+        {
+          "chain": "solana",
+          "address": "2qEHjDLDLbuBgRYvsxhc5D6uDWAivNFZGan56P1tpump",
+          "symbol": "Pnut ",
+          "name": "Peanut the Squirrel ",
+          "pools": [
+            "4AZRPNEfCJ7iw28rJu5aUyeQhYcvdcNm8cswyL51AY9i"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "doge_department_announced",
+      "title": "DOGE department announced (surprise)",
+      "instant": "2024-11-13T01:30:00Z",
+      "kind": "surprise_hype",
+      "subjects": [
+        {
+          "chain": "bsc",
+          "address": "0xbA2aE424d960c26247Dd6c32edC70B295c744C43",
+          "symbol": "DOGE",
+          "name": "Dogecoin",
+          "pools": [
+            "0x353d328eFbEf48b79a570cBc2fdE20F40e9f2063"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "musk_kekius_maximus",
+      "title": "Musk renames himself Kekius Maximus (surprise)",
+      "instant": "2024-12-31T12:00:00Z",
+      "kind": "surprise_hype",
+      "subjects": [
+        {
+          "chain": "ethereum",
+          "address": "0x26E550AC11B26f78A04489d5F20f24E3559f7Dd9",
+          "symbol": "KEKIUS",
+          "name": "Kekius Maximus",
+          "pools": [
+            "0xFFf8D5fFF6Ee3226fa2F5d7D5D8C3Ff785be9C74"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "trump_coin_launch",
+      "title": "TRUMP coin launch, other Trump coins (surprise)",
+      "instant": "2025-01-18T02:00:00Z",
+      "kind": "surprise_hype",
+      "subjects": [
+        {
+          "chain": "ethereum",
+          "address": "0x576e2BeD8F7b46D34016198911Cdf9886f78bea7",
+          "symbol": "TRUMP",
+          "name": "MAGA",
+          "pools": [
+            "0xE4b8583cCB95b25737C016ac88E539D0605949e8"
+          ]
+        },
+        {
+          "chain": "solana",
+          "address": "FU1q8vJpZNUrmqsciSjp8bAKKidGsLmouB8CBdf8TKQv",
+          "symbol": "tremp",
+          "name": "doland tremp",
+          "pools": [
+            "5o9kGvozArYNWfbYTZD1WDRkPkkDr6LdpQbUUqM57nFJ"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "inauguration_2025",
+      "title": "Trump inauguration (scheduled)",
+      "instant": "2025-01-20T17:00:00Z",
+      "kind": "scheduled_hype",
+      "subjects": [
+        {
+          "chain": "solana",
+          "address": "6p6xgHyF7AeE6TZkSmFsko444wqoP15icUSqi2jfGiPN",
+          "symbol": "TRUMP",
+          "name": "OFFICIAL TRUMP",
+          "pools": [
+            "Ckp1kwZqosaLU1h3zWtuaMBubyWM7LX3cxYezRVin7p2"
+          ]
+        },
+        {
+          "chain": "solana",
+          "address": "FUAfBo2jgks6gB4Z4LfZkqSZgzNucisEHqnNebaRxM1P",
+          "symbol": "MELANIA",
+          "name": "Melania Meme",
+          "pools": [
+            "9DiruRpjnAnzhn6ts5HGLouHtJrT1JGsPbXNYCrFz2ad"
+          ]
+        },
+        {
+          "chain": "ethereum",
+          "address": "0x576e2BeD8F7b46D34016198911Cdf9886f78bea7",
+          "symbol": "TRUMP",
+          "name": "MAGA",
+          "pools": [
+            "0xE4b8583cCB95b25737C016ac88E539D0605949e8"
+          ]
+        },
+        {
+          "chain": "solana",
+          "address": "FU1q8vJpZNUrmqsciSjp8bAKKidGsLmouB8CBdf8TKQv",
+          "symbol": "tremp",
+          "name": "doland tremp",
+          "pools": [
+            "5o9kGvozArYNWfbYTZD1WDRkPkkDr6LdpQbUUqM57nFJ"
+          ]
+        },
+        {
+          "chain": "bsc",
+          "address": "0xbA2aE424d960c26247Dd6c32edC70B295c744C43",
+          "symbol": "DOGE",
+          "name": "Dogecoin",
+          "pools": [
+            "0x353d328eFbEf48b79a570cBc2fdE20F40e9f2063"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "trump_token_unlock",
+      "title": "TRUMP token unlock (scheduled)",
+      "instant": "2025-04-18T12:00:00Z",
+      "kind": "scheduled_hype",
+      "subjects": [
+        {
+          "chain": "solana",
+          "address": "6p6xgHyF7AeE6TZkSmFsko444wqoP15icUSqi2jfGiPN",
+          "symbol": "TRUMP",
+          "name": "OFFICIAL TRUMP",
+          "pools": [
+            "Ckp1kwZqosaLU1h3zWtuaMBubyWM7LX3cxYezRVin7p2"
+          ]
+        },
+        {
+          "chain": "solana",
+          "address": "FUAfBo2jgks6gB4Z4LfZkqSZgzNucisEHqnNebaRxM1P",
+          "symbol": "MELANIA",
+          "name": "Melania Meme",
+          "pools": [
+            "9DiruRpjnAnzhn6ts5HGLouHtJrT1JGsPbXNYCrFz2ad"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "trump_dinner_announced",
+      "title": "TRUMP holder dinner announced (surprise)",
+      "instant": "2025-04-23T12:00:00Z",
+      "kind": "surprise_hype",
+      "subjects": [
+        {
+          "chain": "solana",
+          "address": "6p6xgHyF7AeE6TZkSmFsko444wqoP15icUSqi2jfGiPN",
+          "symbol": "TRUMP",
+          "name": "OFFICIAL TRUMP",
+          "pools": [
+            "Ckp1kwZqosaLU1h3zWtuaMBubyWM7LX3cxYezRVin7p2"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "trump_holder_dinner",
+      "title": "TRUMP holder dinner (scheduled)",
+      "instant": "2025-05-22T23:00:00Z",
+      "kind": "scheduled_hype",
+      "subjects": [
+        {
+          "chain": "solana",
+          "address": "6p6xgHyF7AeE6TZkSmFsko444wqoP15icUSqi2jfGiPN",
+          "symbol": "TRUMP",
+          "name": "OFFICIAL TRUMP",
+          "pools": [
+            "Ckp1kwZqosaLU1h3zWtuaMBubyWM7LX3cxYezRVin7p2"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "musk_trump_feud",
+      "title": "Musk-Trump feud (bad news)",
+      "instant": "2025-06-05T18:00:00Z",
+      "kind": "negative_surprise",
+      "subjects": [
+        {
+          "chain": "solana",
+          "address": "6p6xgHyF7AeE6TZkSmFsko444wqoP15icUSqi2jfGiPN",
+          "symbol": "TRUMP",
+          "name": "OFFICIAL TRUMP",
+          "pools": [
+            "Ckp1kwZqosaLU1h3zWtuaMBubyWM7LX3cxYezRVin7p2"
+          ]
+        },
+        {
+          "chain": "bsc",
+          "address": "0xbA2aE424d960c26247Dd6c32edC70B295c744C43",
+          "symbol": "DOGE",
+          "name": "Dogecoin",
+          "pools": [
+            "0x353d328eFbEf48b79a570cBc2fdE20F40e9f2063"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "us_midterms_2026",
+      "title": "US midterms result (scheduled)",
+      "instant": "2026-11-04T06:00:00Z",
+      "kind": "scheduled_hype",
+      "subjects": [
+        {
+          "chain": "solana",
+          "address": "6p6xgHyF7AeE6TZkSmFsko444wqoP15icUSqi2jfGiPN",
+          "symbol": "TRUMP",
+          "name": "OFFICIAL TRUMP",
+          "pools": [
+            "Ckp1kwZqosaLU1h3zWtuaMBubyWM7LX3cxYezRVin7p2"
+          ]
+        },
+        {
+          "chain": "solana",
+          "address": "FUAfBo2jgks6gB4Z4LfZkqSZgzNucisEHqnNebaRxM1P",
+          "symbol": "MELANIA",
+          "name": "Melania Meme",
+          "pools": [
+            "9DiruRpjnAnzhn6ts5HGLouHtJrT1JGsPbXNYCrFz2ad"
+          ]
+        },
+        {
+          "chain": "ethereum",
+          "address": "0x576e2BeD8F7b46D34016198911Cdf9886f78bea7",
+          "symbol": "TRUMP",
+          "name": "MAGA",
+          "pools": [
+            "0xE4b8583cCB95b25737C016ac88E539D0605949e8"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "squid_game_s3_premiere",
+      "title": "Squid Game season 3 premiere on Netflix (scheduled)",
+      "instant": "2025-06-27T07:00:00Z",
+      "kind": "scheduled_hype",
+      "subjects": [
+        {
+          "chain": "solana",
+          "address": "6sbSz8r8sqap2DERkxvDLxAHBWpLiD5LnUfiW3wQpump",
+          "symbol": "SQUID",
+          "name": "SQUID GAME",
+          "pools": [
+            "5qsw6YJ92udkhQoJcCvk1jv3v67gP2WkQtVbYaTPHk7R"
+          ]
+        },
+        {
+          "chain": "solana",
+          "address": "3CSeAGiw5TYeuZfB74adUM1M9if1fEDXzr5PrnuNpump",
+          "symbol": "DALMATIAN",
+          "name": "SQUIDGAME",
+          "pools": [
+            "8cVqXcASuS61JhTLQkFdUz5PV5w7BE9RpcjDiGw5662t"
+          ]
+        },
+        {
+          "chain": "solana",
+          "address": "2QKNmoxLBneGeomdgQcFpd9TbAEBNQA8TT5u5MHgpump",
+          "symbol": "SQUIDGAME2",
+          "name": "SQUID GAME 2",
+          "pools": [
+            "74Ay2vETybKpbm4Z4KxtXwp2SPLyc7fnZ2CjpfBH5QVc"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "stranger_things_5_premiere",
+      "title": "Stranger Things 5 volume 1 premiere on Netflix (scheduled)",
+      "instant": "2025-11-27T01:00:00Z",
+      "kind": "scheduled_hype",
+      "subjects": [
+        {
+          "chain": "solana",
+          "address": "T19T49iP3Way5qsMS3etVZxaQweUKmqprz1gqpDpump",
+          "symbol": "STRANGER5",
+          "name": "Stranger Things 5",
+          "pools": [
+            "7LdNJbcwvn5fSR86YSkcQ67cjrmnDkMbiFjGU5a2objp"
+          ]
+        },
+        {
+          "chain": "solana",
+          "address": "71U6Bv1URaroeGS8jX6KVGnzbNkBV95x76C8Y7mcpump",
+          "symbol": "Upsidedown",
+          "name": "Stranger Things AI",
+          "pools": [
+            "DKsYYJ934w2J5CBJC5gPezGk9BKb9CEKoK4rxd2hhcr8"
+          ]
+        }
+      ]
+    }
+  ]
+}

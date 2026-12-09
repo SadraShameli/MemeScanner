@@ -1,0 +1,289 @@
+[
+  {
+    "net_id": "small-transfer",
+    "network_type": "transfer",
+    "nodes": [
+      {
+        "id": "Beqv6dzTcjV2eodo8RRXCiCcnSYrS1vkQKhfqwHXqeit",
+        "participant": true,
+        "holdings": 127088784428947267
+      },
+      {
+        "id": "8Sf5C4Wv6NFaxa65BxDfha6zuE2SBpd2urtXyRTYa8Eb",
+        "participant": true,
+        "holdings": 11913983794455315
+      },
+      {
+        "id": "AmmAuthority111",
+        "participant": true,
+        "holdings": 13589362084638480
+      },
+      {
+        "id": "SoldOut1111111111111111111111111111111111111",
+        "participant": true,
+        "holdings": 92255622083686792
+      }
+    ]
+  },
+  {
+    "net_id": "large-transfer",
+    "network_type": "transfer",
+    "nodes": [
+      {
+        "id": "CdMRJEA33ee3JsLjMNkc9LohTkczSpom63vkyRu988qa",
+        "participant": true,
+        "holdings": 1
+      },
+      {
+        "id": "Crowd000000000000000000000000000000000000000",
+        "participant": true,
+        "holdings": 1
+      },
+      {
+        "id": "Crowd000000000000000000000000000000000000001",
+        "participant": true,
+        "holdings": 1
+      },
+      {
+        "id": "Crowd000000000000000000000000000000000000002",
+        "participant": true,
+        "holdings": 1
+      },
+      {
+        "id": "Crowd000000000000000000000000000000000000003",
+        "participant": true,
+        "holdings": 1
+      },
+      {
+        "id": "Crowd000000000000000000000000000000000000004",
+        "participant": true,
+        "holdings": 1
+      },
+      {
+        "id": "Crowd000000000000000000000000000000000000005",
+        "participant": true,
+        "holdings": 1
+      },
+      {
+        "id": "Crowd000000000000000000000000000000000000006",
+        "participant": true,
+        "holdings": 1
+      },
+      {
+        "id": "Crowd000000000000000000000000000000000000007",
+        "participant": true,
+        "holdings": 1
+      },
+      {
+        "id": "Crowd000000000000000000000000000000000000008",
+        "participant": true,
+        "holdings": 1
+      },
+      {
+        "id": "Crowd000000000000000000000000000000000000009",
+        "participant": true,
+        "holdings": 1
+      },
+      {
+        "id": "Crowd000000000000000000000000000000000000010",
+        "participant": true,
+        "holdings": 1
+      },
+      {
+        "id": "Crowd000000000000000000000000000000000000011",
+        "participant": true,
+        "holdings": 1
+      },
+      {
+        "id": "Crowd000000000000000000000000000000000000012",
+        "participant": true,
+        "holdings": 1
+      },
+      {
+        "id": "Crowd000000000000000000000000000000000000013",
+        "participant": true,
+        "holdings": 1
+      },
+      {
+        "id": "Crowd000000000000000000000000000000000000014",
+        "participant": true,
+        "holdings": 1
+      },
+      {
+        "id": "Crowd000000000000000000000000000000000000015",
+        "participant": true,
+        "holdings": 1
+      },
+      {
+        "id": "Crowd000000000000000000000000000000000000016",
+        "participant": true,
+        "holdings": 1
+      },
+      {
+        "id": "Crowd000000000000000000000000000000000000017",
+        "participant": true,
+        "holdings": 1
+      },
+      {
+        "id": "Crowd000000000000000000000000000000000000018",
+        "participant": true,
+        "holdings": 1
+      },
+      {
+        "id": "Crowd000000000000000000000000000000000000019",
+        "participant": true,
+        "holdings": 1
+      },
+      {
+        "id": "Crowd000000000000000000000000000000000000020",
+        "participant": true,
+        "holdings": 1
+      },
+      {
+        "id": "Crowd000000000000000000000000000000000000021",
+        "participant": true,
+        "holdings": 1
+      },
+      {
+        "id": "Crowd000000000000000000000000000000000000022",
+        "participant": true,
+        "holdings": 1
+      },
+      {
+        "id": "Crowd000000000000000000000000000000000000023",
+        "participant": true,
+        "holdings": 1
+      },
+      {
+        "id": "Crowd000000000000000000000000000000000000024",
+        "participant": true,
+        "holdings": 1
+      },
+      {
+        "id": "Crowd000000000000000000000000000000000000025",
+        "participant": true,
+        "holdings": 1
+      },
+      {
+        "id": "Crowd000000000000000000000000000000000000026",
+        "participant": true,
+        "holdings": 1
+      },
+      {
+        "id": "Crowd000000000000000000000000000000000000027",
+        "participant": true,
+        "holdings": 1
+      },
+      {
+        "id": "Crowd000000000000000000000000000000000000028",
+        "participant": true,
+        "holdings": 1
+      },
+      {
+        "id": "Crowd000000000000000000000000000000000000029",
+        "participant": true,
+        "holdings": 1
+      },
+      {
+        "id": "Crowd000000000000000000000000000000000000030",
+        "participant": true,
+        "holdings": 1
+      },
+      {
+        "id": "Crowd000000000000000000000000000000000000031",
+        "participant": true,
+        "holdings": 1
+      },
+      {
+        "id": "Crowd000000000000000000000000000000000000032",
+        "participant": true,
+        "holdings": 1
+      },
+      {
+        "id": "Crowd000000000000000000000000000000000000033",
+        "participant": true,
+        "holdings": 1
+      },
+      {
+        "id": "Crowd000000000000000000000000000000000000034",
+        "participant": true,
+        "holdings": 1
+      },
+      {
+        "id": "Crowd000000000000000000000000000000000000035",
+        "participant": true,
+        "holdings": 1
+      },
+      {
+        "id": "Crowd000000000000000000000000000000000000036",
+        "participant": true,
+        "holdings": 1
+      },
+      {
+        "id": "Crowd000000000000000000000000000000000000037",
+        "participant": true,
+        "holdings": 1
+      },
+      {
+        "id": "Crowd000000000000000000000000000000000000038",
+        "participant": true,
+        "holdings": 1
+      },
+      {
+        "id": "Crowd000000000000000000000000000000000000039",
+        "participant": true,
+        "holdings": 1
+      },
+      {
+        "id": "Crowd000000000000000000000000000000000000040",
+        "participant": true,
+        "holdings": 1
+      },
+      {
+        "id": "Crowd000000000000000000000000000000000000041",
+        "participant": true,
+        "holdings": 1
+      },
+      {
+        "id": "Crowd000000000000000000000000000000000000042",
+        "participant": true,
+        "holdings": 1
+      },
+      {
+        "id": "Crowd000000000000000000000000000000000000043",
+        "participant": true,
+        "holdings": 1
+      },
+      {
+        "id": "Crowd000000000000000000000000000000000000044",
+        "participant": true,
+        "holdings": 1
+      },
+      {
+        "id": "Crowd000000000000000000000000000000000000045",
+        "participant": true,
+        "holdings": 1
+      },
+      {
+        "id": "Crowd000000000000000000000000000000000000046",
+        "participant": true,
+        "holdings": 1
+      },
+      {
+        "id": "Crowd000000000000000000000000000000000000047",
+        "participant": true,
+        "holdings": 1
+      },
+      {
+        "id": "Crowd000000000000000000000000000000000000048",
+        "participant": true,
+        "holdings": 1
+      },
+      {
+        "id": "Crowd000000000000000000000000000000000000049",
+        "participant": true,
+        "holdings": 1
+      }
+    ]
+  }
+]

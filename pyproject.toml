@@ -1,0 +1,87 @@
+[project]
+name = "meme-scanner"
+version = "0.1.0"
+description = "Async memecoin scanner: theme-driven discovery, rug screening, scoring and a sell-the-news event study"
+readme = "README.md"
+license = "LicenseRef-Proprietary"
+license-files = ["LICENSE"]
+authors = [
+    { name = "Sadra Shameli", email = "47068571+SadraShameli@users.noreply.github.com" }
+]
+requires-python = ">=3.15"
+dependencies = [
+    "aiosqlite>=0.22.1",
+    "alembic>=1.20.1",
+    "babel>=2.18.0",
+    "httpx[http2]>=0.28.1",
+    "joblib>=1.6.0",
+    "langcodes>=3.5.1",
+    "lightgbm>=4.7.0",
+    "numpy>=2.5.4",
+    "pydantic>=2.14.3",
+    "python-dotenv>=1.2.4",
+    "rich>=15.0.0",
+    "scipy>=1.18.1",
+    "solders>=0.29.0",
+    "sqlalchemy[asyncio]>=2.1.8",
+    "tenacity>=9.2.1",
+    "typer>=0.29.1",
+    "tzdata>=2026.6",
+    "unidecode>=1.4.0",
+    "websockets>=17.4",
+]
+
+[project.scripts]
+meme-scanner = "meme_scanner.cli:main"
+meme-scanner-guard = "meme_scanner.guard.cli:main"
+
+[build-system]
+requires = ["uv_build>=0.13.7,<0.14.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+    "pytest-asyncio>=1.4.1.post1",
+    "ruff>=0.17.4",
+    "ty>=0.0.100",
+]
+
+[tool.ruff]
+line-length = 110
+target-version = "py315"
+
+[tool.ruff.lint]
+select = ["ALL"]
+ignore = ["D", "COM812", "CPY001"]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/**" = ["S101", "PLR2004", "INP001"]
+"stubs/**" = ["PYI", "INP001", "ANN401"]
+
+[tool.ruff.lint.flake8-tidy-imports]
+require-lazy = "all"
+
+[tool.ruff.lint.flake8-type-checking]
+runtime-evaluated-base-classes = ["pydantic.BaseModel"]
+runtime-evaluated-decorators = ["dataclasses.dataclass"]
+
+[tool.ruff.lint.pylint]
+max-args = 6
+
+[tool.ty.environment]
+python-version = "3.15"
+extra-paths = ["stubs"]
+
+[tool.ty.src]
+include = ["src", "tests"]
+
+[tool.ty.rules]
+all = "error"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"
+addopts = "-q"
+filterwarnings = ["error"]

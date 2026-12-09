@@ -1,0 +1,229 @@
+{
+ "mint": "4kjruqGHDsSqkMdFfCjV7Vb62HPFhtXyWc2t6JpQzDnz",
+ "token": {
+  "mintAuthority": null,
+  "supply": 987414313868450006,
+  "decimals": 9,
+  "isInitialized": true,
+  "freezeAuthority": null
+ },
+ "tokenMeta": {
+  "name": "GTA VI",
+  "symbol": "GTA6",
+  "uri": "https://gateway.irys.xyz/7tn768QPzFLciuC8M1CJhsFzjMJrKMqUU8p36bJfeJjx",
+  "mutable": false,
+  "updateAuthority": "5CEbueQnq1Ym2uSSx2xXds3jQAqT1BDnkA59RZobSPAG"
+ },
+ "risks": [
+  {
+   "name": "Low Liquidity",
+   "value": "",
+   "description": "Low amount of liquidity",
+   "score": 1000,
+   "level": "danger"
+  },
+  {
+   "name": "High holder correlation",
+   "value": "",
+   "description": "x",
+   "score": 10,
+   "level": "warn"
+  }
+ ],
+ "rugged": false,
+ "totalHolders": 127359,
+ "insiderNetworks": [
+  {
+   "id": "intense-honey-crow",
+   "size": 11,
+   "type": "transfer",
+   "tokenAmount": 254177568857894534,
+   "currentHolding": 254177568857894534,
+   "activeAccounts": 11
+  },
+  {
+   "id": "elastic-copper-reindeer",
+   "size": 5,
+   "type": "transfer",
+   "tokenAmount": 173912630030749447,
+   "currentHolding": 173912630030749447,
+   "activeAccounts": 5
+  },
+  {
+   "id": "hollow-crimson-flamingo",
+   "size": 4,
+   "type": "transfer",
+   "tokenAmount": 170889727927388116,
+   "currentHolding": 170889727927388116,
+   "activeAccounts": 4
+  },
+  {
+   "id": "sharp-graphite-beetle",
+   "size": 5,
+   "type": "transfer",
+   "tokenAmount": 162792624365733216,
+   "currentHolding": 162792624365733216,
+   "activeAccounts": 5
+  },
+  {
+   "id": "witty-coral-anaconda",
+   "size": 3471,
+   "type": "transfer",
+   "tokenAmount": 109357029935912614,
+   "currentHolding": 109357029935912614,
+   "activeAccounts": 3471
+  },
+  {
+   "id": "vast-pink-sardine",
+   "size": 7,
+   "type": "transfer",
+   "tokenAmount": 92255622083686792,
+   "currentHolding": 92255622083686792,
+   "activeAccounts": 7
+  }
+ ],
+ "launchpad": {
+  "name": "StonkFun",
+  "logo": "https://api.rugcheck.xyz/public/logos/stonkfun.png",
+  "url": "https://www.stonkfun.xyz/",
+  "platform": "stonk_fun"
+ },
+ "topHolders": [
+  {
+   "address": "PoolVault111",
+   "amount": 36750760209664365,
+   "decimals": 9,
+   "pct": 40.0,
+   "uiAmount": 36750760.20966437,
+   "uiAmountString": "36750760.209664365",
+   "owner": "AmmAuthority111",
+   "insider": false
+  },
+  {
+   "address": "F94saa91L1irxo6ghqYSfZwUgor2MJ3oD9VL33zPudaA",
+   "amount": 36750760209664365,
+   "decimals": 9,
+   "pct": 3.7219189243554505,
+   "uiAmount": 36750760.20966437,
+   "uiAmountString": "36750760.209664365",
+   "owner": "Beqv6dzTcjV2eodo8RRXCiCcnSYrS1vkQKhfqwHXqeit",
+   "insider": false
+  },
+  {
+   "address": "RD9FLxpzGSvA86R9VsGnhLANa97hjdyPndDQk5nGyMA",
+   "amount": 22510777012149054,
+   "decimals": 9,
+   "pct": 2.279770173065173,
+   "uiAmount": 22510777.012149055,
+   "uiAmountString": "22510777.012149054",
+   "owner": "FDamUzyiEA7Cq1VNiQcbhuHpfCmmcJfgA6DwQQ1hhLd2",
+   "insider": false
+  },
+  {
+   "address": "GhAJ1a5ePS8kZRr1WcSc2217BjLPocAuz9bkKLnmzWT2",
+   "amount": 22024366280306022,
+   "decimals": 9,
+   "pct": 2.2305091156740366,
+   "uiAmount": 22024366.280306023,
+   "uiAmountString": "22024366.280306022",
+   "owner": "8Sf5C4Wv6NFaxa65BxDfha6zuE2SBpd2urtXyRTYa8Eb",
+   "insider": false
+  },
+  {
+   "address": "Fvr329MHoXL92eRwBPnBQUneb167ifp1v8jGLie1RErG",
+   "amount": 15235832159838622,
+   "decimals": 9,
+   "pct": 1.5430029670269134,
+   "uiAmount": 15235832.159838622,
+   "uiAmountString": "15235832.159838622",
+   "owner": "7zs3Cda5C8XWadmFKKfuPyXpo78F5AFY6RXQ3Ec5p9k7",
+   "insider": false
+  },
+  {
+   "address": "EDxWUZ6n4Vb6hSTTcHT3oHD1LuDbNoRF34tZVRF8w4NJ",
+   "amount": 15059229694351033,
+   "decimals": 9,
+   "pct": 1.5251176211283204,
+   "uiAmount": 15059229.694351032,
+   "uiAmountString": "15059229.694351033",
+   "owner": "AVyZMpJXgf3TG7GkMR1owZCoRyBQdXivtYMmu9hRTjHF",
+   "insider": false
+  },
+  {
+   "address": "Fj2gFvtkq2pUVupxQF6gijjRYqJ3WSfcfrrYAVYx9Wkg",
+   "amount": 13057048641247440,
+   "decimals": 9,
+   "pct": 1.322347514904163,
+   "uiAmount": 13057048.64124744,
+   "uiAmountString": "13057048.64124744",
+   "owner": "CdMRJEA33ee3JsLjMNkc9LohTkczSpom63vkyRu988qa",
+   "insider": false
+  },
+  {
+   "address": "4CEhkHQTGiGH3JAUSQRqZ2bDdHufLqaSMk6MqP6XMRTo",
+   "amount": 10693096822443223,
+   "decimals": 9,
+   "pct": 1.0829392153077326,
+   "uiAmount": 10693096.822443224,
+   "uiAmountString": "10693096.822443223",
+   "owner": "C78grZJ81rztDbP8hTG2hequ9ubS4EiXw3fmmQzcWSHj",
+   "insider": false
+  },
+  {
+   "address": "BNZ5Z5pyJTPLca6Er8FPP3EytS37wJU616D3d5sDN29Z",
+   "amount": 6393077082782886,
+   "decimals": 9,
+   "pct": 0.6474563912018207,
+   "uiAmount": 6393077.082782886,
+   "uiAmountString": "6393077.082782886",
+   "owner": "BKefUrcUjKiRGFWFBn7fQoBryk4dqbbZzpw68EN7BfhL",
+   "insider": false
+  },
+  {
+   "address": "2ChCHD7QCa84Q8sc3qAyDxTWitxrGgPBTJQUZ3gzCUuy",
+   "amount": 6131590450184031,
+   "decimals": 9,
+   "pct": 0.6209744343447833,
+   "uiAmount": 6131590.450184031,
+   "uiAmountString": "6131590.450184031",
+   "owner": "J88F7ACj9sb9MetJxjgmv5RX3b17Uz38hqYBHAnUWaw3",
+   "insider": false
+  },
+  {
+   "address": "BUZYphkdt5LDgnZxr7CeZ1koQgHKg1kEPPeagPAv93xY",
+   "amount": 5934285510399831,
+   "decimals": 9,
+   "pct": 0.6009924534262359,
+   "uiAmount": 5934285.510399831,
+   "uiAmountString": "5934285.510399831",
+   "owner": "4fP5P1m8ejvPVuPvbwyn7ssdbaBXsdijJSAAfmxVGMsK",
+   "insider": false
+  },
+  {
+   "address": "ALYvxvx3CztjP9wY6GfFJsMe8jp9qh8pvKzeGC7oKVBA",
+   "amount": 5110865675943597,
+   "decimals": 9,
+   "pct": 0.5176009304463557,
+   "uiAmount": 5110865.675943597,
+   "uiAmountString": "5110865.675943597",
+   "owner": "FQFhzZYF2RRB7NESQBKzKWn329dqXxRWKhW9VQc257ur",
+   "insider": false
+  },
+  {
+   "address": "73MrWHvgbkzc6c5jNRLvatrw1mXs5EL1jmF4v8a75iT5",
+   "amount": 5091663503053759,
+   "decimals": 9,
+   "pct": 0.5156562378669451,
+   "uiAmount": 5091663.503053759,
+   "uiAmountString": "5091663.503053759",
+   "owner": "BxSyCeHn7v6JUzRrLonRf2QjVv8TQvHTUa8jfD3VqewA",
+   "insider": false
+  }
+ ],
+ "knownAccounts": {
+  "AmmAuthority111": {
+   "name": "Raydium",
+   "type": "AMM"
+  }
+ }
+}

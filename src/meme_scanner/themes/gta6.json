@@ -1,0 +1,350 @@
+{
+  "key": "gta6",
+  "title": "GTA VI",
+  "queries": [
+    "GTA",
+    "GTA6",
+    "GTA 6",
+    "GTA VI",
+    "GTAVI",
+    "Grand Theft Auto",
+    "Vice City",
+    "Leonida",
+    "Lucia",
+    "Lucia Caminos",
+    "Jason Duval",
+    "Rockstar",
+    "Dacity",
+    "DacityCoin",
+    "Cyberleek",
+    "侠盗猎车"
+  ],
+  "include": [
+    "gta*",
+    "grand theft",
+    "theft auto",
+    "vice city",
+    "leonida",
+    "lucia",
+    "jason duval",
+    "rockstar",
+    "dacity*",
+    "cyberleek",
+    "侠盗猎车"
+  ],
+  "exclude": [
+    "derulo",
+    "rockstar energy"
+  ],
+  "official": {
+    "domains": [
+      "rockstargames.com",
+      "rsg.ms",
+      "rockstar.games",
+      "rockstargames.net",
+      "rockstargames.co.uk",
+      "rockstargames.de",
+      "rockstargames.fr",
+      "rockstargames.es",
+      "rockstargames.jp",
+      "gtavi.com",
+      "grandtheftautovi.com",
+      "grandtheftauto6.com",
+      "grandtheftauto.com",
+      "vicecity.com",
+      "reddeadredemption.com",
+      "rockstarwarehouse.com",
+      "thelostanddamned-lejeu.com",
+      "rockstarleeds.com",
+      "rockstarlincoln.com",
+      "rockstarlincoln.co.uk",
+      "rockstarindia.com",
+      "rockstarsandiego.com",
+      "rockstartoronto.com",
+      "rockstarnewengland.com",
+      "rockstarlondon.com",
+      "gtavi-thealbum.com",
+      "take2games.com",
+      "taketwo.com",
+      "2k.com",
+      "zynga.com"
+    ],
+    "pages": [
+      "rockstargames.com/VI",
+      "store.rockstargames.com",
+      "support.rockstargames.com",
+      "socialclub.rockstargames.com",
+      "x.com/RockstarGames",
+      "x.com/RockstarSupport",
+      "instagram.com/rockstargames",
+      "threads.com/@rockstargames",
+      "facebook.com/rockstargames",
+      "youtube.com/@RockstarGames",
+      "youtube.com/rockstargames",
+      "youtube.com/user/RockstarGames",
+      "youtube.com/channel/UC6VcWc1rAoWdBCM0JxrRQ3A",
+      "tiktok.com/@rockstargames",
+      "twitch.tv/rockstargames",
+      "discord.gg/rockstargames",
+      "discord.com/invite/rockstargames",
+      "whatsapp.com/channel/0029Vabs4uK35fLqWp3ZER3t",
+      "linkedin.com/company/rockstar-games",
+      "space.bilibili.com/3493119632870068",
+      "youtube.com/@RockstarGamesUK",
+      "youtube.com/@RockstarGamesANZ",
+      "youtube.com/@RockstarGamesBE",
+      "youtube.com/@RockstarGamesDE",
+      "youtube.com/@RockstarGamesFrance",
+      "youtube.com/@RockstarGamesMX",
+      "youtube.com/@rockstargamesbrasil",
+      "youtube.com/@rockstargamesespana",
+      "youtube.com/@rockstargamesitalia",
+      "youtube.com/@rockstargamesjapan",
+      "youtube.com/@rockstargamespolska",
+      "youtube.com/@rockstargamesrussia",
+      "open.spotify.com/user/rockstargames",
+      "music.apple.com/us/curator/rockstar-games/1161935873",
+      "store.steampowered.com/developer/rockstargames",
+      "store.steampowered.com/publisher/rockstargames",
+      "store.steampowered.com/franchise/rockstargames",
+      "store.steampowered.com/curator/1541443",
+      "store.steampowered.com/app/3240220",
+      "store.steampowered.com/app/271590",
+      "store.steampowered.com/app/1174180",
+      "store.steampowered.com/app/1404210",
+      "store.steampowered.com/app/2668510",
+      "store.steampowered.com/app/12210",
+      "store.steampowered.com/app/1546990",
+      "store.steampowered.com/app/1547000",
+      "store.steampowered.com/app/1546970",
+      "store.steampowered.com/app/12120",
+      "store.steampowered.com/app/12110",
+      "store.steampowered.com/app/12100",
+      "store.steampowered.com/app/204100",
+      "store.steampowered.com/app/110800",
+      "store.epicgames.com/p/grand-theft-auto-v",
+      "store.epicgames.com/p/red-dead-redemption-2",
+      "store.playstation.com/product/EP1004-PPSA01547_00-GTAVISTANDARD001",
+      "store.playstation.com/product/EP1004-PPSA01547_00-GTAVIULTIMATE001",
+      "store.playstation.com/concept/10000730",
+      "playstation.com/games/grand-theft-auto-vi",
+      "playstation.com/GTAVIfeatures",
+      "xbox.com/games/store/grand-theft-auto-vi/9P3H4968GRSM",
+      "xbox.com/games/store/grand-theft-auto-vi-ultimate-edition/9NNZSNHLR63L",
+      "xbox.com/games/store/grand-theft-auto-vi/9NL3WWNZLZZN",
+      "xbox.com/games/grand-theft-auto-vi",
+      "microsoft.com/store/productid/c496clvxmjp8",
+      "microsoft.com/store/productid/9n2zdn7nwqkv",
+      "store.playstation.com/product/EP1004-PPSA01721_00-GTAVCROSSGENBUND",
+      "store.playstation.com/product/UP1004-CUSA00419_00-GTAVDIGITALDOWNL",
+      "store.playstation.com/concept/209441",
+      "store.playstation.com/concept/10006164",
+      "store.playstation.com/concept/10003543",
+      "netflix.com/GTAVI",
+      "netflix.com/title/83035795",
+      "shop.thewynwoodwalls.com/collections/gtavi",
+      "miamiheatstore.com/collections/vc",
+      "linkedin.com/company/take-2-interactive-software-inc-"
+    ],
+    "host_aliases": {
+      "x.com": [
+        "twitter.com",
+        "www.twitter.com",
+        "mobile.twitter.com",
+        "mobile.x.com",
+        "www.x.com"
+      ],
+      "youtube.com": [
+        "www.youtube.com",
+        "m.youtube.com",
+        "youtu.be",
+        "music.youtube.com"
+      ],
+      "facebook.com": [
+        "www.facebook.com",
+        "m.facebook.com",
+        "fb.com",
+        "fb.me",
+        "web.facebook.com"
+      ],
+      "instagram.com": [
+        "www.instagram.com",
+        "instagr.am"
+      ],
+      "threads.com": [
+        "threads.net",
+        "www.threads.net",
+        "www.threads.com"
+      ],
+      "tiktok.com": [
+        "www.tiktok.com",
+        "m.tiktok.com"
+      ],
+      "twitch.tv": [
+        "www.twitch.tv",
+        "m.twitch.tv"
+      ],
+      "discord.gg": [
+        "discord.com/invite",
+        "discordapp.com/invite"
+      ],
+      "whatsapp.com": [
+        "www.whatsapp.com"
+      ],
+      "linkedin.com": [
+        "www.linkedin.com",
+        "*.linkedin.com (country subdomains such as uk., in., au.)"
+      ],
+      "store.playstation.com": [
+        "store.playstation.com/<locale>/..."
+      ],
+      "xbox.com": [
+        "www.xbox.com/<locale>/..."
+      ],
+      "store.steampowered.com": [
+        "steamcommunity.com/app/<id> (same app id)"
+      ],
+      "netflix.com/GTAVI": [
+        "netflix.com/<locale>/title/83035795",
+        "netflix.com/title/83035795"
+      ]
+    }
+  },
+  "pinned": [],
+  "release": {
+    "title": "GTA VI unlock",
+    "date": "2026-11-19",
+    "local_time": "00:00:00",
+    "reference": "Europe/Amsterdam",
+    "regions": [
+      {
+        "label": "New Zealand (first unlock worldwide)",
+        "zone": "Pacific/Auckland"
+      },
+      {
+        "label": "Amsterdam",
+        "zone": "Europe/Amsterdam"
+      },
+      {
+        "label": "London",
+        "zone": "Europe/London"
+      },
+      {
+        "label": "New York (US stores, midnight ET)",
+        "zone": "America/New_York"
+      }
+    ]
+  },
+  "catalysts": [
+    {
+      "key": "trailer_1",
+      "title": "GTA VI trailer 1",
+      "instant": "2023-12-04T23:00:00Z",
+      "kind": "scheduled_hype"
+    },
+    {
+      "key": "delay_to_may_2026",
+      "title": "Delay to May 2026",
+      "instant": "2025-05-02T16:00:00Z",
+      "kind": "negative_surprise"
+    },
+    {
+      "key": "trailer_2",
+      "title": "GTA VI trailer 2",
+      "instant": "2025-05-06T14:00:00Z",
+      "kind": "surprise_hype"
+    },
+    {
+      "key": "delay_to_nov_2026",
+      "title": "Delay to Nov 2026",
+      "instant": "2025-11-06T21:00:00Z",
+      "kind": "negative_surprise"
+    },
+    {
+      "key": "extended_look",
+      "title": "Extended Look (Netflix)",
+      "instant": "2026-08-28T00:00:00Z",
+      "kind": "scheduled_hype"
+    },
+    {
+      "key": "launch_trailer",
+      "title": "Launch trailer",
+      "instant": "2026-10-15T15:00:00Z",
+      "kind": "surprise_hype"
+    },
+    {
+      "key": "preload",
+      "title": "Pre-load opens",
+      "instant": "2026-11-10T00:00:00Z",
+      "kind": "scheduled_hype"
+    },
+    {
+      "key": "trump_inauguration",
+      "title": "TRUMP coin: inauguration (non-GTA analog)",
+      "instant": "2025-01-20T17:00:00Z",
+      "kind": "scheduled_hype",
+      "subjects": [
+        {
+          "chain": "solana",
+          "address": "6p6xgHyF7AeE6TZkSmFsko444wqoP15icUSqi2jfGiPN",
+          "symbol": "TRUMP",
+          "name": "OFFICIAL TRUMP",
+          "pools": [
+            "3C5YE97HADPDxZehYq9Cis8AXr9aNyrUsczKzE1nDbW9"
+          ]
+        }
+      ]
+    }
+  ],
+  "basket": {
+    "budget_usd": 2200,
+    "rounds": [
+      "2026-11-13T19:00:00Z"
+    ],
+    "entries": [
+      {
+        "ema_hours": 48,
+        "below_ema": 0.15,
+        "volume_hours": 6,
+        "volume_ratio": 1.0,
+        "bar": "15m",
+        "until": "2026-11-14T06:00:00Z"
+      },
+      {
+        "ema_hours": 2,
+        "below_ema": 0.2,
+        "volume_hours": 1,
+        "volume_ratio": 0,
+        "bar": "1m",
+        "until": "2026-11-14T06:00:00Z"
+      }
+    ],
+    "coins": [
+      {
+        "address": "4kjruqGHDsSqkMdFfCjV7Vb62HPFhtXyWc2t6JpQzDnz",
+        "symbol": "GTA6",
+        "weight": 0.30
+      },
+      {
+        "address": "HsprHxBRgiVaQdRf3TnKNuZZtaX9JUSPgMFdAkk6pump",
+        "symbol": "GATO",
+        "weight": 0.25
+      },
+      {
+        "address": "DKYcjobF7HPtL9RyQBRdeRQ2iWvizpfbgWwPWNXdpump",
+        "symbol": "DacityCoin",
+        "weight": 0.15
+      },
+      {
+        "address": "nxPqZ4F7ux8Vph5NFu25rEP6Kx9Gr1U6Fmj36Rjpump",
+        "symbol": "Dacity",
+        "weight": 0.15
+      },
+      {
+        "address": "ApZuxdpzMrbEYTGEzeY9afh5pj9d6qPRJCTgQYiipbKg",
+        "symbol": "CYBERLEEK",
+        "weight": 0.15
+      }
+    ]
+  }
+}
