@@ -7,7 +7,7 @@ lazy import pytest
 lazy from typer.testing import CliRunner
 
 lazy from meme_scanner.cli import cli, stop_on_signals
-lazy from meme_scanner.commands import LIVE_FLAG, TRADE_GROUP, TradeCommand
+lazy from meme_scanner.commands import TRADE_GROUP, TradeCommand
 lazy from meme_scanner.settings import (
     BIRDEYE_KEY_VARIABLE,
     DATABASE_FILE,
@@ -126,4 +126,4 @@ def test_every_trade_command_is_on_the_cli_with_the_live_flag(command: TradeComm
     result = RUNNER.invoke(cli, [TRADE_GROUP, command, "--help"])
 
     assert result.exit_code == 0
-    assert LIVE_FLAG in result.output
+    assert "--live" in result.output
