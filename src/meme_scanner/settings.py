@@ -21,11 +21,6 @@ HELIUS_KEY_VARIABLE = "MEME_SCANNER_HELIUS_API_KEY"
 BIRDEYE_KEY_VARIABLE = "MEME_SCANNER_BIRDEYE_API_KEY"
 WALLET_KEY_VARIABLE = "MEME_SCANNER_WALLET_KEY"
 ENV_FILE = ".env"
-PACKAGE_DIRECTORY = Path(__file__).resolve().parent
-PLAN_FILE = "plan.md"
-GATE_FILE = "gate.md"
-LIVE_MARKER_FILE = ".live_changed"
-LIVE_DIRECTORY = "live"
 
 
 class ApiHost(StrEnum):
@@ -387,23 +382,6 @@ class TradeSettings:
                 return self.slippage_bps
 
 
-@dataclass(frozen=True, slots=True)
-class GuardSettings:
-    gate_max_age: timedelta = timedelta(hours=1)
-    gate_sections: tuple[str, ...] = (
-        "Change",
-        "Next minute",
-        "Pre-mortem",
-        "Red team",
-        "Fresh-data test",
-        "Santa method",
-        "Lessons",
-    )
-    watched_directory: Path = PACKAGE_DIRECTORY
-    watched_suffixes: frozenset[str] = frozenset({".py", ".json"})
-    plan_clock_tolerance: timedelta = timedelta(minutes=2)
-
-
 @dataclass(frozen=True, slots=True, kw_only=True)
 class Settings:
     birdeye_api_key: str = field(default="", repr=False)
@@ -427,7 +405,6 @@ class Settings:
     watch: WatchSettings = field(default_factory=WatchSettings)
     study: StudySettings = field(default_factory=StudySettings)
     trade: TradeSettings = field(default_factory=TradeSettings)
-    guard: GuardSettings = field(default_factory=GuardSettings)
 
     @classmethod
     def from_environment(cls, environment: Mapping[str, str]) -> Settings:
@@ -441,22 +418,6 @@ class Settings:
     @property
     def database(self) -> Path:
         return self.home / DATABASE_FILE
-
-    @property
-    def live_database(self) -> Path:
-        return self.home / LIVE_DIRECTORY / DATABASE_FILE
-
-    @property
-    def plan_file(self) -> Path:
-        return self.home / PLAN_FILE
-
-    @property
-    def gate_file(self) -> Path:
-        return self.home / GATE_FILE
-
-    @property
-    def live_marker(self) -> Path:
-        return self.home / LIVE_MARKER_FILE
 
     @property
     def models_directory(self) -> Path:

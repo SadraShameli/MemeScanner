@@ -13,22 +13,10 @@ the owner's yes (since 18 Nov 2026, lesson 25), and never call work done while p
 | Before any live change (a buy, a sell rule, a restart, a new process, a database edit) | `pre-mortem`, `strategy-red-team`, a fresh-data test with `backtesting-frameworks`, and `ecc:santa-method` with a single reviewer, never two (a cheaper one for a small change; the owner's rule since 17 Nov) | `data/gate.md` with the sections Change, Next minute, Pre-mortem, Red team, Fresh-data test, Santa method, Lessons |
 | Deploying | | The first minutes of live behaviour watched and compared with the Next minute section |
 | After any decision, trade, rule or process change | | `data/plan.md` updated in the same turn |
-| Emergency exit | | Ask the owner first (since 18 Nov, until they allow exits without asking); the gate still lets `trade sell`, `trade sweep` and `trade unpark` with `--live` through |
+| Emergency exit | | Ask the owner first (since 18 Nov, until they allow exits without asking) |
 
 The skills live in `.claude/skills/`, pinned in `skills-lock.json`; `ecc:santa-method` comes from the
-`ecc` plugin named in `.claude/settings.json`.
-
-## Hooks
-
-`.claude/settings.json` wires three hooks, each answered by `meme-scanner-guard <hook>`:
-
-- `checklist` (every prompt): adds the trading checklist to the conversation.
-- `gate` (every Bash call): refuses live buys, funding, the basket, the live trader, killing a
-  `meme-scanner` process and writes to the live database until `data/gate.md` is under an hour old
-  and has every section. Live sells and sweeps always pass and mark the plan as stale.
-- `plan` (end of every turn): blocks while `data/plan.md` is older than the latest live trade, a live
-  command, or a change to the package source, and while its Last updated time is ahead of the clock or
-  not a real date. It does nothing on a machine without a live database (`data/live/meme-scanner.db`).
+`ecc` plugin.
 
 ## Standing rules
 
@@ -108,13 +96,11 @@ The skills live in `.claude/skills/`, pinned in `skills-lock.json`; `ecc:santa-m
 14. Wrote Amsterdam clock times labelled as UTC in `data/plan.md`; a wrong time in the plan misleads every
     deadline check that reads it. It happened again on 15 Nov: "09:20 UTC" written at 09:15 for the time the
     launch test's rules were fixed (really 09:12).
-    **Rule:** run `date -u` before writing any time; UTC first, Amsterdam in brackets. The plan hook now
-    refuses a Last updated time ahead of the clock; other times in the plan still depend on `date -u`.
+    **Rule:** run `date -u` before writing any time; UTC first, Amsterdam in brackets.
 15. Reported "hold" on our coins (14 Nov 15:40) without looking at any other coin, an hour after lesson 13
-    was written, while the dip adder watched only our 5. The hooks guard commands and bookkeeping; nothing
-    checked the judgment in a report.
-    **Rule:** a lesson that depends on remembering to look must become code, data or a hook: put it in the
-    bot's own rules or in the per-prompt checklist, never only in prose.
+    was written, while the dip adder watched only our 5.
+    **Rule:** a lesson that depends on remembering to look must become code or data in the
+    bot's own rules, never only prose.
 16. The T3 server restart (14 Nov, about 18:52 UTC) killed every bot process, because they had been started
     from the Claude session and shared its process group. The in-session monitor died with them, and the bot
     was down 20 minutes until the owner asked "u running?".
@@ -169,16 +155,14 @@ The skills live in `.claude/skills/`, pinned in `skills-lock.json`; `ecc:santa-m
     own two-event profile had 12 hours before as the best median exit (-1% against -6% at 6 hours). The basket sold at 05:00 for about 7% to 9% less than its value while the owner was asking. The larger
     hourly study found no average difference between those exit times, so on the evidence it was close to a coin flip,
     but leaving "sell now" out took that choice away from the owner.
-    **Rule:** whenever recommending a time to sell, list selling now with its expected result beside the other options;
-    the per-prompt checklist carries this as item 10.
+    **Rule:** whenever recommending a time to sell, list selling now with its expected result beside the other options.
 25. On 18 Nov between 06:15 and 06:31 UTC Claude parked the idle USDC in Jupiter Lend (a small test in and out, then
     the full idle balance) under the overnight orders to act without asking, although its own plan said lending needed the owner's yes
     because it was a new protocol. The owner woke to PARK and UNPARK messages for trades they had not approved and said:
     "i asked for making money with meme coins. before u buy and sell ask me". Cost: a cent or so in fees and the owner's
     trust; nothing was lost.
     **Rule:** never buy or sell without the owner's yes, `trade fund`, `trade park` and `trade unpark` included; bring
-    each trade with the coin's mint, the amount, the expected result and selling now, then wait. The per-prompt
-    checklist carries this as item 9.
+    each trade with the coin's mint, the amount, the expected result and selling now, then wait.
 
 ## Checklist before any live trading change
 

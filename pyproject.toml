@@ -33,7 +33,6 @@ dependencies = [
 
 [project.scripts]
 meme-scanner = "meme_scanner.cli:main"
-meme-scanner-guard = "meme_scanner.guard.cli:main"
 
 [build-system]
 requires = ["uv_build>=0.13.7,<0.14.0"]

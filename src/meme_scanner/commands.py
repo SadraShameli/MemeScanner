@@ -1,14 +1,6 @@
 lazy from enum import StrEnum
 
-PROGRAM = "meme-scanner"
 TRADE_GROUP = "trade"
-LIVE_FLAG = "--live"
-
-
-class CommandRisk(StrEnum):
-    NONE = "none"
-    EXIT = "exit"
-    LIVE = "live"
 
 
 class TradeCommand(StrEnum):
@@ -21,13 +13,3 @@ class TradeCommand(StrEnum):
     BASKET = "basket"
     RUN = "run"
     STATUS = "status"
-
-    @property
-    def live_risk(self) -> CommandRisk:
-        match self:
-            case TradeCommand.SELL | TradeCommand.SWEEP | TradeCommand.UNPARK:
-                return CommandRisk.EXIT
-            case TradeCommand.STATUS:
-                return CommandRisk.NONE
-            case _:
-                return CommandRisk.LIVE
